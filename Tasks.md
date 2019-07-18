@@ -10,8 +10,8 @@
 - jpg
 
 #memory ( mem. vs. nodes )
-mulit : vald
-mpi : harry
-serial : mizanur
+- mulit : vald
+- mpi : harry
+- serial : mizanur
 
 
