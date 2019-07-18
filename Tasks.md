@@ -9,7 +9,7 @@
 - dims 600 x 600
 - jpg
 
-#memory ( mem. vs. nodes )
+# memory ( mem. vs. nodes )
 - mulit : vald
 - mpi : harry
 - serial : mizanur
